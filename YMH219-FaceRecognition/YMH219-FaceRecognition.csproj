@@ -53,6 +53,9 @@
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="GoruntuYardimcisi.cs" />
+    <Compile Include="KameraServisi.cs" />
+    <Compile Include="YuzAlgilayici.cs" />
     <Compile Include="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -64,6 +67,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+    <Content Include="Veri\haarcascade_frontalface_default.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
