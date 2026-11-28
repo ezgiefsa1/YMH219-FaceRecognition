@@ -56,6 +56,9 @@
     <Compile Include="GoruntuYardimcisi.cs" />
     <Compile Include="KameraServisi.cs" />
     <Compile Include="YuzAlgilayici.cs" />
+    <Compile Include="OrnekDeposu.cs" />
+    <Compile Include="TahminSonucu.cs" />
+    <Compile Include="YuzTanimayici.cs" />
     <Compile Include="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
