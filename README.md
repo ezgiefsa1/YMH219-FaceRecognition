@@ -54,7 +54,11 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi. **OpenCvSharp** (
 
 ## Ekran Görüntüleri
 
-*(ekran görüntüleri eklenecek)*
+### Yüz algılama
+![Yüz algılama](screenshots/algilama.png)
+
+### Yüz tanıma
+![Yüz tanıma](screenshots/tanima.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
